@@ -60,6 +60,9 @@ itself find their way back to the community.
 
 # API Reference Documentation
 """
+import utils.http_session
+import utils.transport
+import utils.session
 try:
     from ._version import version as __version__
 except ImportError:
